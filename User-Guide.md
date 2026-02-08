@@ -127,9 +127,11 @@ Tab Cluster is designed to be fast with keyboard navigation:
 |-----|--------|
 | **Tab** | Move focus between window cards |
 | **Arrow Up/Down** | Navigate tabs within a focused window |
+| **Arrow Left/Right** | Move focus between window cards |
 | **Enter** | Activate the focused tab or switch to focused window |
 | **Escape** | Clear search |
 | **Option+M / Alt+M** | Open Tab Cluster or focus search |
+| **Ctrl+h/j/k/l** | Vim-style navigation (left/down/up/right) |
 
 ## Collapsing Cards
 
